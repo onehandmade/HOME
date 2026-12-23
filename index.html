@@ -20,48 +20,62 @@ section{border-left:5px solid var(--accent)}
 h3{margin:2rem 0 .5rem;color:var(--accent);font-size:1.5rem}
 .toc a{color:var(--accent);margin-right:1rem}
 .warn{border:2px solid #d99a00;border-radius:12px;padding:0 1rem;margin:1rem 0}
+.mission{background:var(--accent);color:var(--on);border-radius:18px;padding:2.5rem 1.5rem;margin:1.5rem 0;text-align:center}
+.mission h2{font-size:1rem;text-transform:uppercase;letter-spacing:.15em;margin:0}
+.mission p{font-size:2rem;font-weight:800;line-height:1.3;margin:.8rem 0 0}
+.mission{background:#111;color:#fff;border:6px solid var(--accent);transform:rotate(-1deg)}
+.mission h2{color:#6fd39a}
+.mission p{font-family:Impact,system-ui,sans-serif;font-size:2.4rem;text-transform:uppercase}
+:root{color-scheme:dark;--bg:#0a0a0a;--card:#151515;--text:#f2f2f2;--accent:#4dff88;--on:#000}
+h1,h2,h3,.btn,button{font-family:Impact,"Arial Narrow",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.03em}
+h1{font-size:3rem}
+h3{background:var(--accent);color:#000;display:inline-block;padding:.2rem .8rem;transform:rotate(-1.5deg)}
+section{border-radius:0;border:2px solid var(--accent);border-left-width:10px}
+.btn,button{border-radius:0}
 </style>
 </head>
 <body>
 <main>
 <nav><button onclick="show('en')">English</button> <button onclick="show('hu')">Magyar</button></nav>
-<div lang="en" id="en"><header><h1>Dani’s projects</h1><p>Tools that make computers and games more accessible.</p></header>
-<p class="toc"><a href="#en-input">Input and typing</a><a href="#en-video">Video and graphics</a><a href="#en-games">Games</a></p>
+<div lang="en" id="en"><div class="mission"><h2>Our rebellion</h2><p>TEAR DOWN THE WALLS! Our hands, our rules. We never asked permission, and we never will!</p></div>
+<header><h1>Dani’s arsenal</h1><p>Built to smash barriers. No permission needed.</p></header>
+<p class="toc"><a href="#en-input">Type your way</a><a href="#en-video">Make some noise</a><a href="#en-games">Take back the games</a></p>
 <div class="warn"><h2>⚠ AI warning</h2><p>These projects were made with help from AI. Please test them before relying on them, and if you prefer not to use AI-assisted software, you now know in advance.</p></div>
-<h3 id="en-input">Input and typing</h3>
+<h3 id="en-input">Type your way</h3>
 <section><h2>Combo ReMapper</h2><p>Key combinations with a single input.</p><a class="btn" href="https://onehandmade.github.io/combo_remapper/">Website</a><a class="btn" href="https://github.com/onehandmade/combo_remapper">View on GitHub</a></section>
 <section><h2>OSK Maker</h2><p>Design your own on-screen keyboards.</p><a class="btn" href="https://github.com/onehandmade/OSK-Maker">View on GitHub</a></section>
 <section><h2>Krita keyboard</h2><p>One-handed on-screen keyboard for Krita (preset in OSK Maker).</p><a class="btn" href="https://github.com/onehandmade/OSK-Maker">View on GitHub</a></section>
 <section><h2>Math keyboard</h2><p>On-screen keyboard for mathematical symbols.</p><a class="btn" href="https://github.com/onehandmade/math_osk-">View on GitHub</a></section>
 <section><h2>Coding keyboard</h2><p>Mouse-operated on-screen keyboard for programming.</p><a class="btn" href="https://github.com/onehandmade/coding_osk">View on GitHub</a></section>
 <section><h2>Voice Coder</h2><p>Hands-free dictation into any Windows application.</p><a class="btn" href="https://github.com/onehandmade/voice_coder-">View on GitHub</a></section>
-<h3 id="en-video">Video and graphics</h3>
+<h3 id="en-video">Make some noise</h3>
 <section><h2>FX Studio</h2><p>Live video effects for streaming and recording.</p><a class="btn" href="https://github.com/onehandmade/FX-Studio">View on GitHub</a></section>
 <section><h2>Camcorder for OBS</h2><p>A 2005 camcorder look for your camera.</p><a class="btn" href="https://github.com/onehandmade/OBS-camcord-Filter">View on GitHub</a></section>
 <section><h2>UV texture fitter</h2><p>Fits images onto 3D model UV templates.</p><a class="btn" href="https://github.com/onehandmade/uv_fitter">View on GitHub</a></section>
-<h3 id="en-games">Games</h3>
+<h3 id="en-games">Take back the games</h3>
 <section><h2>Monika After Story submods</h2><p>No Scares and Gentle Quit.</p><a class="btn" href="https://github.com/onehandmade/MAS-Comfort-Pack">View on GitHub</a></section>
-<section><h2>Why these exist</h2><p>I have cerebral palsy, which affects my legs and hands, so I am mobility-impaired. I build tools that make computers and games easier to use, especially where companies don’t.</p></section>
-<section><h2>Contact</h2><p><a class="btn" href="https://github.com/onehandmade/HOME/issues/new">Send me a message</a></p><p><small>Needs a free GitHub account. Messages are public.</small></p></section>
+<section><h2>Why we fight</h2><p>I have cerebral palsy, which affects my legs and hands, so I am mobility-impaired. I build tools that make computers and games easier to use, especially where companies don’t.</p></section>
+<section><h2>Join the fight</h2><p><a class="btn" href="https://github.com/onehandmade/HOME/issues/new">Send me a message</a></p><p><small>Needs a free GitHub account. Messages are public.</small></p></section>
 <footer>Created by Dani, who is mobility-impaired. © 2026 · Developed with AI assistance</footer></div>
-<div lang="hu" id="hu" hidden><header><h1>Dani projektjei</h1><p>Eszközök, amelyek akadálymentesebbé teszik a számítógépet és a játékokat.</p></header>
-<p class="toc"><a href="#hu-input">Bevitel és gépelés</a><a href="#hu-video">Videó és grafika</a><a href="#hu-games">Játékok</a></p>
+<div lang="hu" id="hu" hidden><div class="mission"><h2>A mi lázadásunk</h2><p>LE A FALAKKAL! A mi kezünk, a mi szabályaink. Sosem kértünk engedélyt, és nem is fogunk!</p></div>
+<header><h1>Dani fegyvertára</h1><p>Falakat döntünk le. Engedély nem kell.</p></header>
+<p class="toc"><a href="#hu-input">Gépelj a magad módján</a><a href="#hu-video">Csapj zajt</a><a href="#hu-games">Vedd vissza a játékokat</a></p>
 <div class="warn"><h2>⚠ Figyelmeztetés: MI</h2><p>Ezek a projektek mesterséges intelligencia segítségével készültek. Kérjük, használat előtt próbálja ki őket. Ha nem szeretne MI-vel készült szoftvert használni, most előre tud róla.</p></div>
-<h3 id="hu-input">Bevitel és gépelés</h3>
+<h3 id="hu-input">Gépelj a magad módján</h3>
 <section><h2>Combo ReMapper</h2><p>Billentyűkombinációk egyetlen mozdulattal.</p><a class="btn" href="https://onehandmade.github.io/combo_remapper/">Weboldal</a><a class="btn" href="https://github.com/onehandmade/combo_remapper">Megnyitás a GitHubon</a></section>
 <section><h2>OSK Maker</h2><p>Saját képernyő-billentyűzet tervezése.</p><a class="btn" href="https://github.com/onehandmade/OSK-Maker">Megnyitás a GitHubon</a></section>
 <section><h2>Krita keyboard</h2><p>Egykezes képernyő-billentyűzet a Kritához (az OSK Maker előbeállítása).</p><a class="btn" href="https://github.com/onehandmade/OSK-Maker">Megnyitás a GitHubon</a></section>
 <section><h2>Math keyboard</h2><p>Képernyő-billentyűzet matematikai jelekhez.</p><a class="btn" href="https://github.com/onehandmade/math_osk-">Megnyitás a GitHubon</a></section>
 <section><h2>Coding keyboard</h2><p>Egérrel kezelhető képernyő-billentyűzet programozáshoz.</p><a class="btn" href="https://github.com/onehandmade/coding_osk">Megnyitás a GitHubon</a></section>
 <section><h2>Voice Coder</h2><p>Diktálás kéz nélkül bármely windowsos programba.</p><a class="btn" href="https://github.com/onehandmade/voice_coder-">Megnyitás a GitHubon</a></section>
-<h3 id="hu-video">Videó és grafika</h3>
+<h3 id="hu-video">Csapj zajt</h3>
 <section><h2>FX Studio</h2><p>Élő videóeffektek streameléshez és felvételhez.</p><a class="btn" href="https://github.com/onehandmade/FX-Studio">Megnyitás a GitHubon</a></section>
 <section><h2>Camcorder for OBS</h2><p>2005-ös videókamera-hatás a kamerádhoz.</p><a class="btn" href="https://github.com/onehandmade/OBS-camcord-Filter">Megnyitás a GitHubon</a></section>
 <section><h2>UV texture fitter</h2><p>Képek illesztése 3D modellek UV-sablonjára.</p><a class="btn" href="https://github.com/onehandmade/uv_fitter">Megnyitás a GitHubon</a></section>
-<h3 id="hu-games">Játékok</h3>
+<h3 id="hu-games">Vedd vissza a játékokat</h3>
 <section><h2>Monika After Story submods</h2><p>No Scares és Gentle Quit.</p><a class="btn" href="https://github.com/onehandmade/MAS-Comfort-Pack">Megnyitás a GitHubon</a></section>
-<section><h2>Miért készülnek</h2><p>Cerebrál paralízisem van, amely a lábaimat és a kezeimet érinti, ezért mozgássérült vagyok. Olyan eszközöket készítek, amelyek megkönnyítik a számítógép és a játékok használatát, különösen ott, ahol a cégek erről nem gondoskodnak.</p></section>
-<section><h2>Kapcsolat</h2><p><a class="btn" href="https://github.com/onehandmade/HOME/issues/new">Üzenet küldése</a></p><p><small>Ingyenes GitHub-fiók szükséges. Az üzenetek nyilvánosak.</small></p></section>
+<section><h2>Miért harcolunk</h2><p>Cerebrál paralízisem van, amely a lábaimat és a kezeimet érinti, ezért mozgássérült vagyok. Olyan eszközöket készítek, amelyek megkönnyítik a számítógép és a játékok használatát, különösen ott, ahol a cégek erről nem gondoskodnak.</p></section>
+<section><h2>Állj be közénk</h2><p><a class="btn" href="https://github.com/onehandmade/HOME/issues/new">Üzenet küldése</a></p><p><small>Ingyenes GitHub-fiók szükséges. Az üzenetek nyilvánosak.</small></p></section>
 <footer>Készítette: Dani, aki mozgássérült. © 2026 · Mesterséges intelligencia segítségével készült</footer></div>
 </main>
 <script>
