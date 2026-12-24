@@ -50,16 +50,43 @@ section{box-shadow:8px 8px 0 #ffe600;margin:1.8rem 0}
 .mission p{color:#fff;text-shadow:3px 3px 0 #000}
 .btn,button{background:#ffe600;color:#000;border:3px solid #000;box-shadow:5px 5px 0 var(--accent);margin:.3rem .6rem .5rem 0}
 .alt{background:var(--accent);color:#000}
+.why summary{cursor:pointer;font-family:Impact,system-ui,sans-serif;text-transform:uppercase;font-size:1.4rem;list-style:none;display:inline-block}
+.punch{font-size:clamp(2.2rem,9vw,4rem);line-height:1.15}
+.pad{display:inline-block;width:3rem;height:3rem;line-height:3rem;margin:.25rem;border:3px solid var(--accent);border-radius:50%;text-align:center;touch-action:none;user-select:none}.pad.on{background:var(--accent)}
+.out{font-size:1.8rem;font-weight:800}
 </style>
 </head>
 <body>
 <main>
 <nav><button onclick="show('en')">English</button> <button onclick="show('hu')">Magyar</button> <button onclick="document.body.classList.toggle('uncensored')">True version (swearing) / Az igazi változat (káromkodással)</button></nav>
-<div lang="en" id="en"><div class="mission"><h2><span class="clean">Wake up</span><span class="raw">Wake the hell up</span></h2><p><span class="clean">ENOUGH! They locked us out, so we’re kicking the door off its hinges. Our hands. Our rules. Our games!</span><span class="raw">FUCK THEM AND THEIR LAZY, HALF-ASSED DESIGN! They took our money and locked us out. So we’re smashing the fucking door down. Our hands. Our rules. Our games!</span></p></div>
-<div class="real"><p>I have cerebral palsy. It affects both my legs and both my hands.</p><p><span class="clean">“Just press faster” is not advice. It is a locked door.</span><span class="raw">“Just press faster”? Fuck that. My hands don’t work that way, and they never will.</span></p><p>I’m not waiting to be fixed. <strong>Fix the games.</strong></p></div>
+<div lang="en" id="en">
+<h1 class="punch">One key. They wouldn’t give me one key.</h1>
+<p><button class="noise" data-done="Link copied">📣 Make some noise</button></p>
+<details class="why"><summary class="btn">Hack the corporations</summary>
+<section><p><strong>No break-ins. We hack their excuses. Send them this.</strong></p><p class="letter" style="white-space:pre-line">Hello,
+
+I want to play your game, but its controls shut me out.
+
+Please let players remap every button, switch holding and mashing to toggles, and adjust or skip timed inputs.
+
+About 1 in 6 people live with a significant disability. We are worth it.
+
+When will you add these?</p><p><button class="copy" data-done="Copied">Copy the letter</button></p></section></details>
+<div class="mission"><h2><span class="clean">Wake up</span><span class="raw">Wake the hell up</span></h2><p><span class="clean">ENOUGH! They locked us out, so we’re kicking the door off its hinges. Our hands. Our rules. Our games!</span><span class="raw">FUCK THEM AND THEIR LAZY, HALF-ASSED DESIGN! They took our money and locked us out. So we’re smashing the fucking door down. Our hands. Our rules. Our games!</span></p></div>
+<div class="mission"><p><span class="clean">Your excuses are trash. Your locked buttons are trash. Fix your game or get out of our way.</span><span class="raw">Your excuses are fucking garbage. Your locked buttons are garbage. Fix your shit or get the hell out of our way.</span></p></div>
 <header><h1>Dani’s arsenal</h1><p>Built to smash barriers. No permission needed.</p></header>
-<section class="rant"><h2>Decades of silence</h2><p>For decades, too many game companies looked straight past us. New engines, bigger budgets, shinier graphics, and still no way to change the damn buttons.</p><p><span class="clean">That is not an oversight. After this long, it is a choice.</span><span class="raw">That is not a fucking oversight. After this long, it is a choice.</span></p><h2>How is this supposed to be fun?</h2><p>Failing the same button prompt again and again. Hands aching. Watching the story stop at a wall you were never built to climb. That is not a challenge. That is being thrown out of something you paid for.</p><h2>How we take it back</h2><ul><li>One key does the work of many.</li><li>Toggle what they expect you to hold.</li><li>Let turbo do the mashing.</li><li>Build a keyboard that fits you, not them.</li><li>Share it, so the next person doesn’t start from nothing.</li></ul><p><strong>And the fun part? We’re taking it back without asking.</strong></p><p><strong><span class="clean">Keep your excuses. We’re going to enjoy watching them rot. Every wall you built, we’ll gut, strip for parts and leave wide open. And we’ll be grinning the whole damn time.</span><span class="raw">Choke on your excuses, you soulless suits. Every fucking wall you built, we’ll gut, strip for parts and leave wide open. And we’ll be grinning the whole damn time.</span></strong></p><h2>“It isn’t worth it.”</h2><p>That’s what they say. Worth <em>what</em>? A menu option? A few more lines of code? <span class="clean">They’re telling you that you aren’t worth it.</span><span class="raw">They’re telling you to your face that you aren’t worth a damn thing.</span></p><p><strong><span class="clean">Wrong. We are worth it. We always were.</span><span class="raw">Fuck that. We are worth it. We always were.</span></strong></p></section>
-<p class="toc"><a href="#en-input">Type your way</a><a href="#en-video">Make some noise</a><a href="#en-games">Take back the games</a></p>
+<details class="why"><summary class="btn">My story</summary>
+<div class="real"><p>I have cerebral palsy. It affects both my legs and both my hands.</p><p><span class="clean">“Just press faster” is not advice. It is a locked door.</span><span class="raw">“Just press faster”? Fuck that. My hands don’t work that way, and they never will.</span></p><p>I’m not waiting to be fixed. <strong>Fix the games.</strong></p><p>I had this project in mind for a few years.</p><p>Then I reached out to a company that could very easily have made one key rebindable. They didn’t. They said it isn’t worth it.</p><p>That’s when I decided to go all in.</p><p><a class="btn" href="https://github.com/onehandmade/HOME/issues/new">Join the revolution</a></p></div>
+</details>
+<details class="why"><summary class="btn">Why we do this</summary>
+<section><h2>Listen up. This isn’t a pose.</h2><p>A few studios got it right. Too many still haven’t. We’re not sitting in the dark waiting for the rest.</p><p>I’m not here to look tough. I’m here because my hands are mine, my games are mine, and I’m done apologizing for either.</p><p>My amp is a script. My riff is one key. Turn it up.</p></section>
+<section><h2>The ugly truth</h2><p>You can pay full price and never see the ending.</p><p>Some of us have to hand the controller to someone else and watch them play our own game.</p><p>“Easy mode” doesn’t help if you still have to hammer a button your hand can’t hammer.</p><p><span class="clean">And it can be done. The Xbox Adaptive Controller arrived in 2018. The Last of Us Part II shipped in 2020 with remappable controls and a long list of options. So what’s everyone else’s excuse?</span><span class="raw">And it can be done. The Xbox Adaptive Controller arrived in 2018. The Last of Us Part II shipped in 2020 with remappable controls and a long list of options. So what the hell is everyone else’s excuse?</span></p></section>
+<section><h2>“Not enough of you to matter.”</h2><p><span class="clean">Wrong.</span><span class="raw">Bullshit.</span> The <a href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health" style="color:var(--accent)">World Health Organization</a> estimates 1.3 billion people, 1 in 6, live with a significant disability. Not every one of them needs the same settings. That is exactly why we need options.</p><p><span class="clean">And if it were only one player, that player would still have paid.</span><span class="raw">And if it were only one player, that player still paid full damn price.</span></p></section>
+<section class="rant"><h2>Decades of silence</h2><p>For decades, too many game companies looked straight past us. New engines, bigger budgets, shinier graphics, and still too many games where you can’t change the damn buttons.</p><p><span class="clean">That is not an oversight. After this long, it is a choice.</span><span class="raw">That is not a fucking oversight. After this long, it is a choice.</span></p><h2>How is this supposed to be fun?</h2><p>Failing the same button prompt again and again. Hands aching. Watching the story stop at a wall you were never built to climb. That is not a challenge. That is being thrown out of something you paid for.</p><h2>How we take it back</h2><ul><li>One key does the work of many.</li><li>Toggle what they expect you to hold.</li><li>Let turbo do the mashing.</li><li>Build a keyboard that fits you, not them.</li><li>Share it, so the next person doesn’t start from nothing.</li></ul><p><strong>And the fun part? We’re taking it back without asking.</strong></p><h2>“It isn’t worth it.”</h2><p>That’s what they say. Worth <em>what</em>? A menu option? A few more lines of code? <span class="clean">They’re telling you that you aren’t worth it.</span><span class="raw">They’re telling you to your face that you aren’t worth a damn thing.</span></p><p><strong><span class="clean">Wrong. We are worth it. We always were.</span><span class="raw">Fuck that. We are worth it. We always were.</span></strong></p></section>
+<section><h2>Why we fight</h2><p>I have cerebral palsy, which affects my legs and hands, so I am mobility-impaired. I build tools that make computers and games easier to use, especially where companies don’t.</p></section>
+</details>
+
+<p class="toc"><a href="#en-input">Type your way</a><a href="#en-video">Make some noise</a><a href="#en-games">Take back the games</a><a href="#en-posters">Posters</a></p>
 <div class="warn"><h2>⚠ AI warning</h2><p>These projects were made with help from AI. Please test them before relying on them, and if you prefer not to use AI-assisted software, you now know in advance.</p></div>
 <h3 id="en-input">Type your way</h3>
 <section><h2>Combo ReMapper</h2><p>Five keys? Screw that. One input does it.</p><a class="btn" href="https://onehandmade.github.io/combo_remapper/">Website</a><a class="btn" href="https://github.com/onehandmade/combo_remapper">Grab it</a></section>
@@ -74,14 +101,43 @@ section{box-shadow:8px 8px 0 #ffe600;margin:1.8rem 0}
 <section><h2>UV texture fitter</h2><p>Fits images onto 3D model UV templates.</p><p>Drop your art onto the model’s template and stop fighting the layout.</p><a class="btn" href="https://github.com/onehandmade/uv_fitter">Grab it</a></section>
 <h3 id="en-games">Take back the games</h3>
 <section><h2>Monika After Story submods</h2><p>Your game, your nerves: No Scares and Gentle Quit.</p><a class="btn" href="https://github.com/onehandmade/MAS-Comfort-Pack">Grab it</a></section>
-<section><h2>Why we fight</h2><p>I have cerebral palsy, which affects my legs and hands, so I am mobility-impaired. I build tools that make computers and games easier to use, especially where companies don’t.</p></section>
 <section><h2>Join the fight</h2><p><a class="btn" href="https://github.com/onehandmade/HOME/issues/new">Join the rebels</a></p><p><small>Needs a free GitHub account. Messages are public.</small></p></section>
+<h3 id="en-posters">Posters</h3>
+<div class="poster" style="background:#000;color:#fff;padding:2rem 1.5rem;margin:1.5rem 0;border:6px solid #000;font-family:Impact,system-ui,sans-serif;text-align:center"><div style="font-size:clamp(2.2rem,9vw,4rem);line-height:1.1">ONE KEY.</div><div style="font-size:1.8rem;margin-top:1rem"><span class="clean">YOU REFUSED ME ONE KEY.</span><span class="raw">YOU REFUSED ME ONE FUCKING KEY.</span></div></div>
+<p><button class="dl">⬇ Download poster</button></p>
+<div class="poster" style="background:#ff1f3d;color:#000;padding:2rem 1.5rem;margin:1.5rem 0;border:6px solid #000;font-family:Impact,system-ui,sans-serif;text-align:center"><div style="font-size:clamp(2.2rem,9vw,4rem);line-height:1.1">“NOT WORTH IT”?</div><div style="font-size:1.8rem;margin-top:1rem"><span class="clean">SAY IT TO OUR FACES.</span><span class="raw">SAY IT TO OUR FACES, YOU COWARDS.</span></div></div>
+<p><button class="dl">⬇ Download poster</button></p>
+<div class="poster" style="background:#ffe600;color:#000;padding:2rem 1.5rem;margin:1.5rem 0;border:6px solid #000;font-family:Impact,system-ui,sans-serif;text-align:center"><div style="font-size:clamp(2.2rem,9vw,4rem);line-height:1.1">FIX YOUR GAMES.</div><div style="font-size:1.8rem;margin-top:1rem"><span class="clean">We are DONE asking.</span><span class="raw">We are FUCKING DONE asking.</span></div></div>
+<p><button class="dl">⬇ Download poster</button></p>
 <footer>Created by Dani, who is mobility-impaired. © 2026 · Developed with AI assistance</footer></div>
-<div lang="hu" id="hu" hidden><div class="mission"><h2><span class="clean">Ébresztő</span><span class="raw">Ébresztő, a kurva életbe</span></h2><p><span class="clean">ELÉG VOLT! Kizártak minket, hát tövestül berúgjuk az ajtót. A mi kezünk. A mi szabályaink. A mi játékaink!</span><span class="raw">BASZÓDJANAK MEG A LUSTA, ÖSSZECSAPOTT TERVEZÉSÜKKEL EGYÜTT! Elvették a pénzünket, aztán kizártak minket. Hát szétverjük azt a kibaszott ajtót. A mi kezünk. A mi szabályaink. A mi játékaink!</span></p></div>
-<div class="real"><p>Cerebrál paralízisem van. Mindkét lábamat és mindkét kezemet érinti.</p><p><span class="clean">A „nyomd gyorsabban” nem tanács. Ez egy zárt ajtó.</span><span class="raw">„Nyomd gyorsabban”? A francokat! Az én kezem nem így működik, és soha nem is fog.</span></p><p>Nem arra várok, hogy engem megjavítsanak. <strong>A játékokat javítsátok meg.</strong></p></div>
+<div lang="hu" id="hu" hidden>
+<h1 class="punch">Egy billentyű. Egyetlen billentyűt sem adtak.</h1>
+<p><button class="noise" data-done="Link másolva">📣 Csapj zajt</button></p>
+<details class="why"><summary class="btn">Hackeld meg a nagyvállalatokat</summary>
+<section><p><strong>Nem törünk be sehová. A kifogásaikat törjük fel. Küldd el nekik ezt.</strong></p><p class="letter" style="white-space:pre-line">Üdvözlöm!
+
+Szeretnék játszani a játékukkal, de az irányítása kizár.
+
+Kérem, tegyék átkioszthatóvá az összes gombot, legyen kapcsoló a nyomva tartás és a püfölés helyett, és lehessen az időzített részeket beállítani vagy átugrani.
+
+Nagyjából minden hatodik ember jelentős egészségi akadállyal él. Megérjük.
+
+Mikor vezetik be ezeket?</p><p><button class="copy" data-done="Másolva">Levél másolása</button></p></section></details>
+<div class="mission"><h2><span class="clean">Ébresztő</span><span class="raw">Ébresztő, a kurva életbe</span></h2><p><span class="clean">ELÉG VOLT! Kizártak minket, hát tövestül berúgjuk az ajtót. A mi kezünk. A mi szabályaink. A mi játékaink!</span><span class="raw">BASZÓDJANAK MEG A LUSTA, ÖSSZECSAPOTT TERVEZÉSÜKKEL EGYÜTT! Elvették a pénzünket, aztán kizártak minket. Hát szétverjük azt a kibaszott ajtót. A mi kezünk. A mi szabályaink. A mi játékaink!</span></p></div>
+<div class="mission"><p><span class="clean">A kifogásaitok szemétbe valók. A lezárt gombjaitok is. Javítsátok meg a játékot, vagy álljatok félre az útból.</span><span class="raw">A kifogásaitok egy rakás szar. A lezárt gombjaitok is. Hozzátok rendbe a szarotokat, vagy takarodjatok az útból.</span></p></div>
 <header><h1>Dani fegyvertára</h1><p>Falakat döntünk le. Engedély nem kell.</p></header>
-<section class="rant"><h2>Évtizedek csendje</h2><p>Évtizedeken át túl sok játékcég nézett keresztül rajtunk. Új motorok, nagyobb költségvetés, csillogóbb grafika, és még mindig nem lehet átállítani a rohadt gombokat.</p><p><span class="clean">Ez nem figyelmetlenség. Ennyi idő után ez döntés.</span><span class="raw">Ez nem egy kibaszott véletlen. Ennyi idő után ez döntés.</span></p><h2>Hogy lenne ez szórakoztató?</h2><p>Ugyanazt a gombfeliratot elrontani újra meg újra. Fájó kezek. Nézni, ahogy a történet megáll egy falnál, amit neked nem lehet megmászni. Ez nem kihívás. Ez azt jelenti, hogy kidobnak valamiből, amiért fizettél.</p><h2>Hogyan vesszük vissza</h2><ul><li>Egy billentyű elvégzi sok munkáját.</li><li>Kapcsoló lesz abból, amit nyomva kellene tartani.</li><li>A püfölést a turbó végzi.</li><li>Olyan billentyűzetet építünk, ami ránk illik, nem rájuk.</li><li>Megosztjuk, hogy a következőnek ne nulláról kelljen kezdenie.</li></ul><p><strong>És tudod, mi benne a buli? Kérdés nélkül vesszük vissza.</strong></p><p><strong><span class="clean">Tartsátok meg a kifogásaitokat. Élvezni fogjuk, ahogy elrohadnak. Minden falatokat kibelezzük, alkatrészekre szedjük, és tárva-nyitva hagyjuk. És végig vigyorogni fogunk.</span><span class="raw">Fulladjatok meg a kifogásaitoktól, ti lélektelen öltönyösök. Minden kibaszott falatokat kibelezzük, alkatrészekre szedjük, és tárva-nyitva hagyjuk. És végig vigyorogni fogunk.</span></strong></p><h2>„Nem éri meg.”</h2><p>Ezt mondják. <em>Mit</em> nem ér meg? Egy menüpontot? Néhány sor kódot? <span class="clean">Azt üzenik, hogy te nem éred meg.</span><span class="raw">A szemedbe mondják, hogy egy rohadt fillért sem érsz.</span></p><p><strong><span class="clean">Tévednek. Megérjük. Mindig is megértük.</span><span class="raw">A francokat! Megérjük. Mindig is megértük.</span></strong></p></section>
-<p class="toc"><a href="#hu-input">Gépelj a magad módján</a><a href="#hu-video">Csapj zajt</a><a href="#hu-games">Vedd vissza a játékokat</a></p>
+<details class="why"><summary class="btn">Az én történetem</summary>
+<div class="real"><p>Cerebrál paralízisem van. Mindkét lábamat és mindkét kezemet érinti.</p><p><span class="clean">A „nyomd gyorsabban” nem tanács. Ez egy zárt ajtó.</span><span class="raw">„Nyomd gyorsabban”? A francokat! Az én kezem nem így működik, és soha nem is fog.</span></p><p>Nem arra várok, hogy engem megjavítsanak. <strong>A játékokat javítsátok meg.</strong></p><p>Ez a projekt már néhány éve a fejemben volt.</p><p>Aztán megkerestem egy céget, amely nagyon könnyen átállíthatóvá tehetett volna egy billentyűt. Nem tették meg. Azt mondták, nem éri meg.</p><p>Akkor döntöttem el, hogy mindent beleadok.</p><p><a class="btn" href="https://github.com/onehandmade/HOME/issues/new">Csatlakozz a forradalomhoz</a></p></div>
+</details>
+<details class="why"><summary class="btn">Miért csináljuk</summary>
+<section><h2>Figyelj. Ez nem póz.</h2><p>Néhány stúdió jól csinálta. Túl sok még mindig nem. Nem ülünk a sötétben a többiekre várva.</p><p>Nem azért vagyok itt, hogy keménynek látsszak. Azért, mert a kezem az enyém, a játékaim az enyémek, és egyikért sem kérek többé bocsánatot.</p><p>Az erősítőm egy szkript. A riffem egyetlen billentyű. Tekerd fel.</p></section>
+<section><h2>A csúnya igazság</h2><p>Kifizetheted a teljes árat, és sosem látod a végét.</p><p>Néhányunknak át kell adnia a kontrollert valaki másnak, és nézni, ahogy ő játszik a saját játékunkkal.</p><p>A „könnyű mód” nem segít, ha ugyanúgy püfölni kell egy gombot, amit a kezed nem tud püfölni.</p><p><span class="clean">Pedig meg lehet csinálni. Az Xbox Adaptive Controller 2018-ban jelent meg. A The Last of Us Part II 2020-ban átállítható irányítással és beállítások hosszú sorával érkezett. Akkor mi a többiek kifogása?</span><span class="raw">Pedig meg lehet csinálni. Az Xbox Adaptive Controller 2018-ban jelent meg. A The Last of Us Part II 2020-ban átállítható irányítással és beállítások hosszú sorával érkezett. Akkor mi a francos kifogása van a többieknek?</span></p></section>
+<section><h2>„Nem vagytok elegen, hogy számítsatok.”</h2><p><span class="clean">Tévedés.</span><span class="raw">Baromság.</span> Az <a href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health" style="color:var(--accent)">Egészségügyi Világszervezet</a> becslése szerint 1,3 milliárd ember, minden hatodik, él jelentős egészségi akadállyal. Nem mindegyiküknek ugyanazok a beállítások kellenek. Pont ezért kellenek választási lehetőségek.</p><p><span class="clean">És ha csak egyetlen játékos lenne, ő akkor is fizetett érte.</span><span class="raw">És ha csak egyetlen játékos lenne, ő akkor is a teljes rohadt árat fizette ki.</span></p></section>
+<section class="rant"><h2>Évtizedek csendje</h2><p>Évtizedeken át túl sok játékcég nézett keresztül rajtunk. Új motorok, nagyobb költségvetés, csillogóbb grafika, és még mindig túl sok játékban nem lehet átállítani a rohadt gombokat.</p><p><span class="clean">Ez nem figyelmetlenség. Ennyi idő után ez döntés.</span><span class="raw">Ez nem egy kibaszott véletlen. Ennyi idő után ez döntés.</span></p><h2>Hogy lenne ez szórakoztató?</h2><p>Ugyanazt a gombfeliratot elrontani újra meg újra. Fájó kezek. Nézni, ahogy a történet megáll egy falnál, amit neked nem lehet megmászni. Ez nem kihívás. Ez azt jelenti, hogy kidobnak valamiből, amiért fizettél.</p><h2>Hogyan vesszük vissza</h2><ul><li>Egy billentyű elvégzi sok munkáját.</li><li>Kapcsoló lesz abból, amit nyomva kellene tartani.</li><li>A püfölést a turbó végzi.</li><li>Olyan billentyűzetet építünk, ami ránk illik, nem rájuk.</li><li>Megosztjuk, hogy a következőnek ne nulláról kelljen kezdenie.</li></ul><p><strong>És tudod, mi benne a buli? Kérdés nélkül vesszük vissza.</strong></p><h2>„Nem éri meg.”</h2><p>Ezt mondják. <em>Mit</em> nem ér meg? Egy menüpontot? Néhány sor kódot? <span class="clean">Azt üzenik, hogy te nem éred meg.</span><span class="raw">A szemedbe mondják, hogy egy rohadt fillért sem érsz.</span></p><p><strong><span class="clean">Tévednek. Megérjük. Mindig is megértük.</span><span class="raw">A francokat! Megérjük. Mindig is megértük.</span></strong></p></section>
+<section><h2>Miért harcolunk</h2><p>Cerebrál paralízisem van, amely a lábaimat és a kezeimet érinti, ezért mozgássérült vagyok. Olyan eszközöket készítek, amelyek megkönnyítik a számítógép és a játékok használatát, különösen ott, ahol a cégek erről nem gondoskodnak.</p></section>
+</details>
+
+<p class="toc"><a href="#hu-input">Gépelj a magad módján</a><a href="#hu-video">Csapj zajt</a><a href="#hu-games">Vedd vissza a játékokat</a><a href="#hu-posters">Plakátok</a></p>
 <div class="warn"><h2>⚠ Figyelmeztetés: MI</h2><p>Ezek a projektek mesterséges intelligencia segítségével készültek. Kérjük, használat előtt próbálja ki őket. Ha nem szeretne MI-vel készült szoftvert használni, most előre tud róla.</p></div>
 <h3 id="hu-input">Gépelj a magad módján</h3>
 <section><h2>Combo ReMapper</h2><p>Öt billentyű? Felejtsd el. Egy mozdulat elég.</p><a class="btn" href="https://onehandmade.github.io/combo_remapper/">Weboldal</a><a class="btn" href="https://github.com/onehandmade/combo_remapper">Vidd el</a></section>
@@ -96,13 +152,39 @@ section{box-shadow:8px 8px 0 #ffe600;margin:1.8rem 0}
 <section><h2>UV texture fitter</h2><p>Képek illesztése 3D modellek UV-sablonjára.</p><p>Tedd a rajzodat a modell sablonjára, és ne küzdj tovább az elrendezéssel.</p><a class="btn" href="https://github.com/onehandmade/uv_fitter">Vidd el</a></section>
 <h3 id="hu-games">Vedd vissza a játékokat</h3>
 <section><h2>Monika After Story submods</h2><p>A te játékod, a te idegeid: No Scares és Gentle Quit.</p><a class="btn" href="https://github.com/onehandmade/MAS-Comfort-Pack">Vidd el</a></section>
-<section><h2>Miért harcolunk</h2><p>Cerebrál paralízisem van, amely a lábaimat és a kezeimet érinti, ezért mozgássérült vagyok. Olyan eszközöket készítek, amelyek megkönnyítik a számítógép és a játékok használatát, különösen ott, ahol a cégek erről nem gondoskodnak.</p></section>
 <section><h2>Állj be közénk</h2><p><a class="btn" href="https://github.com/onehandmade/HOME/issues/new">Csatlakozz a lázadókhoz</a></p><p><small>Ingyenes GitHub-fiók szükséges. Az üzenetek nyilvánosak.</small></p></section>
+<h3 id="hu-posters">Plakátok</h3>
+<div class="poster" style="background:#000;color:#fff;padding:2rem 1.5rem;margin:1.5rem 0;border:6px solid #000;font-family:Impact,system-ui,sans-serif;text-align:center"><div style="font-size:clamp(2.2rem,9vw,4rem);line-height:1.1">EGY BILLENTYŰ.</div><div style="font-size:1.8rem;margin-top:1rem"><span class="clean">EGYET SEM ADTATOK.</span><span class="raw">EGY ROHADT BILLENTYŰT SEM ADTATOK.</span></div></div>
+<p><button class="dl">⬇ Plakát letöltése</button></p>
+<div class="poster" style="background:#ff1f3d;color:#000;padding:2rem 1.5rem;margin:1.5rem 0;border:6px solid #000;font-family:Impact,system-ui,sans-serif;text-align:center"><div style="font-size:clamp(2.2rem,9vw,4rem);line-height:1.1">„NEM ÉRI MEG”?</div><div style="font-size:1.8rem;margin-top:1rem"><span class="clean">MONDJÁTOK A SZEMÜNKBE.</span><span class="raw">MONDJÁTOK A SZEMÜNKBE, GYÁVÁK.</span></div></div>
+<p><button class="dl">⬇ Plakát letöltése</button></p>
+<div class="poster" style="background:#ffe600;color:#000;padding:2rem 1.5rem;margin:1.5rem 0;border:6px solid #000;font-family:Impact,system-ui,sans-serif;text-align:center"><div style="font-size:clamp(2.2rem,9vw,4rem);line-height:1.1">JAVÍTSÁTOK MEG A JÁTÉKAITOKAT.</div><div style="font-size:1.8rem;margin-top:1rem"><span class="clean">ELEGÜNK van a kérlelésből.</span><span class="raw">KURVÁRA ELEGÜNK van a kérlelésből.</span></div></div>
+<p><button class="dl">⬇ Plakát letöltése</button></p>
 <footer>Készítette: Dani, aki mozgássérült. © 2026 · Mesterséges intelligencia segítségével készült</footer></div>
 </main>
 <script>
 function show(l){for(const x of ['en','hu'])document.getElementById(x).hidden=x!==l;document.documentElement.lang=l}
 show('en')
+</script>
+<script>
+document.querySelectorAll('.noise').forEach(b=>b.onclick=()=>{
+if(navigator.share)navigator.share({title:document.title,url:location.href}).catch(()=>{});
+else if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(()=>b.textContent=b.dataset.done).catch(()=>{});
+});
+document.querySelectorAll('.copy').forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(b.closest('section').querySelector('.letter').textContent).then(()=>b.textContent=b.dataset.done).catch(()=>{})});
+</script>
+<script>
+document.querySelectorAll('.dl').forEach(b=>b.onclick=()=>{
+const p=b.parentElement.previousElementSibling,st=getComputedStyle(p),c=document.createElement('canvas');
+c.width=1240;c.height=1754;const x=c.getContext('2d');
+x.fillStyle=st.backgroundColor;x.fillRect(0,0,1240,1754);x.fillStyle=st.color;x.textAlign='center';
+const wrap=(t,size,y)=>{x.font=size+'px Impact, "Arial Narrow", sans-serif';let l='';
+for(const w of t.split(/\s+/)){if(l&&x.measureText(l+' '+w).width>1100){x.fillText(l,620,y);y+=size*1.15;l=w}else l=l?l+' '+w:w}
+x.fillText(l,620,y,1100);return y+size*1.15};
+const y=wrap(p.children[0].innerText,150,360);wrap(p.children[1].innerText,90,y+150);
+x.font='bold 44px Arial';x.fillText('onehandmade.github.io/HOME',620,1650);
+c.toBlob(o=>{const a=document.createElement('a');a.href=URL.createObjectURL(o);a.download='poster.png';a.click()});
+});
 </script>
 </body>
 </html>
